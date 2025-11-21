@@ -12,7 +12,7 @@
 	<artifactId>SpringBoot</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>FindMyTrain</name>
-	<description>find my trainf spring boot project </description>
+	<description>Aadhar Pan Matcher spring boot project </description>
 	<url/>
 	<licenses>
 		<license/>

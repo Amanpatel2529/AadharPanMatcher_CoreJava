@@ -11,7 +11,7 @@
 	<groupId>com.genie</groupId>
 	<artifactId>SpringBoot</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>FindMyTrain</name>
+	<name>AadharPanMatcher</name>
 	<description>Aadhar Pan Matcher spring boot project </description>
 	<url/>
 	<licenses>
